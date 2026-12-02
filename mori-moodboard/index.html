@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f6f2ec" />
+  <meta name="description" content="MORI — a little corner for collecting moods, colors and inspiration." />
+  <title>MORI — Mood Archive</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="MORI home"><span class="brand-mark">✳</span> mori<span class="brand-dot">.</span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a class="nav-link active" href="#discover">Discover</a>
+      <a class="nav-link" href="#collections">Collections</a>
+      <a class="nav-link" href="#about">About</a>
+    </nav>
+    <div class="top-actions">
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle color theme" title="Toggle theme">☼</button>
+      <button class="saved-top" id="savedFilter" aria-pressed="false">♡ <span>Saved</span> <b id="savedCount">0</b></button>
+      <button class="menu-btn" id="menuToggle" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="discover">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> YOUR LITTLE INTERNET CORNER</p>
+        <h1>Collect the<br><em>feeling</em> of things.</h1>
+        <p class="hero-sub">A soft space for visual inspiration, tiny obsessions<br class="desktop-only"> and all the things that feel like <i>you.</i></p>
+        <a class="explore-btn" href="#board">Explore the moodboard <span>↘</span></a>
+        <div class="hero-note"><span class="note-star">✳</span><span>ISSUE 001 &nbsp;·&nbsp; A STUDY IN SOFTNESS</span></div>
+      </div>
+      <div class="hero-art" aria-label="Decorative three dimensional composition">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-sun"></div>
+        <div class="floating-label label-top">slow mornings<br><small>vol. 01</small></div>
+        <div class="hero-object">
+          <div class="object-face object-front"><span>m</span></div>
+          <div class="object-face object-side"></div>
+          <div class="object-face object-top"></div>
+        </div>
+        <div class="hero-flower">✿</div>
+        <div class="floating-label label-bottom">made of little things ✧</div>
+        <div class="hero-spark spark-a">✧</div><div class="hero-spark spark-b">✳</div>
+      </div>
+      <div class="hero-bottom"><span>SCROLL TO WANDER</span><span class="scroll-line"></span><span>SEOUL / EVERYWHERE</span></div>
+    </section>
+
+    <section class="intro-strip" id="collections">
+      <div><span class="strip-kicker">A VISUAL DIARY</span><h2>Find your next <i>little thing.</i></h2></div>
+      <p>Color palettes, spaces, outfits and objects —<br>gathered for your curious eye.</p>
+    </section>
+
+    <section class="board-section" id="board">
+      <div class="board-heading">
+        <div><p class="eyebrow">THE INSPIRATION BOARD</p><h2>Currently <i>into...</i></h2></div>
+        <div class="board-tools">
+          <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Find a mood..." aria-label="Search inspiration"></label>
+          <button class="shuffle-btn" id="shuffleBtn">↝ <span>Shuffle</span></button>
+        </div>
+      </div>
+      <div class="filters" id="filters" aria-label="Filter inspiration">
+        <button class="filter-chip selected" data-filter="all">All moods <span>✳</span></button>
+        <button class="filter-chip" data-filter="spaces">Spaces</button>
+        <button class="filter-chip" data-filter="style">Style</button>
+        <button class="filter-chip" data-filter="objects">Objects</button>
+        <button class="filter-chip" data-filter="colors">Colors</button>
+      </div>
+      <div class="masonry" id="masonry">
+        <article class="pin pin-tall" data-category="spaces" data-title="sunlit corners">
+          <div class="pin-image"><img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=85" alt="Warm minimalist living room with soft natural light" loading="lazy"><button class="save-btn" aria-label="Save sunlit corners">♡</button><span class="image-tag">01 / SPACES</span></div>
+          <div class="pin-meta"><div><h3>Sunlit corners</h3><p>quiet spaces, softer days</p></div><span class="pin-arrow">↗</span></div>
+        </article>
+        <article class="pin pin-short" data-category="style" data-title="everyday uniform">
+          <div class="pin-image"><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=85" alt="Editorial street style outfit" loading="lazy"><button class="save-btn" aria-label="Save everyday uniform">♡</button><span class="image-tag">02 / STYLE</span></div>
+          <div class="pin-meta"><div><h3>Everyday uniform</h3><p>easy layers, lived-in denim</p></div><span class="pin-arrow">↗</span></div>
+        </article>
+        <article class="pin pin-medium" data-category="objects" data-title="little rituals">
+          <div class="pin-image"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=85" alt="Coffee and a calm morning ritual" loading="lazy"><button class="save-btn" aria-label="Save little rituals">♡</button><span class="image-tag">03 / OBJECTS</span></div>
+          <div class="pin-meta"><div><h3>Little rituals</h3><p>the art of taking a pause</p></div><span class="pin-arrow">↗</span></div>
+        </article>
+        <article class="pin pin-color" data-category="colors" data-title="peach and paper">
+          <div class="palette-card" role="img" aria-label="Four soft peach and cream color swatches"><div class="swatch s1"></div><div class="swatch s2"></div><div class="swatch s3"></div><div class="swatch s4"></div><span>COLOR STUDY Nº 04</span></div>
+          <div class="pin-meta"><div><h3>Peach & paper</h3><p>#E8B8A4 · #F3E8D8</p></div><span class="pin-arrow">↗</span></div>
+        </article>
+        <article class="pin pin-medium" data-category="spaces" data-title="the reading nook">
+          <div class="pin-image"><img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=85" alt="Calm bedroom with natural textures" loading="lazy"><button class="save-btn" aria-label="Save the reading nook">♡</button><span class="image-tag">05 / SPACES</span></div>
+          <div class="pin-meta"><div><h3>The reading nook</h3><p>somewhere to disappear</p></div><span class="pin-arrow">↗</span></div>
+        </article>
+        <article class="pin pin-tall" data-category="objects" data-title="a little still life">
+          <div class="pin-image"><img src="https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?auto=format&fit=crop&w=900&q=85" alt="Minimal still life with flowers and objects" loading="lazy"><button class="save-btn" aria-label="Save a little still life">♡</button><span class="image-tag">06 / OBJECTS</span></div>
+          <div class="pin-meta"><div><h3>A little still life</h3><p>ordinary things, extraordinary light</p></div><span class="pin-arrow">↗</span></div>
+        </article>
+        <article class="pin pin-short" data-category="style" data-title="soft structure">
+          <div class="pin-image"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85" alt="Fashion styling inspiration" loading="lazy"><button class="save-btn" aria-label="Save soft structure">♡</button><span class="image-tag">07 / STYLE</span></div>
+          <div class="pin-meta"><div><h3>Soft structure</h3><p>shape, texture, repeat</p></div><span class="pin-arrow">↗</span></div>
+        </article>
+        <article class="pin pin-color" data-category="colors" data-title="matcha afternoon">
+          <div class="palette-card green-palette" role="img" aria-label="Four muted green color swatches"><div class="swatch"></div><div class="swatch"></div><div class="swatch"></div><div class="swatch"></div><span>COLOR STUDY Nº 08</span></div>
+          <div class="pin-meta"><div><h3>Matcha afternoon</h3><p>#A8B39A · #E5E4D4</p></div><span class="pin-arrow">↗</span></div>
+        </article>
+      </div>
+      <div class="empty-state" id="emptyState" hidden>No little things found. Try another search ✳</div>
+      <div class="board-foot"><span>YOU'VE REACHED THE END OF THIS LITTLE WORLD</span><span>✳ &nbsp; KEEP LOOKING CLOSER</span></div>
+    </section>
+
+    <section class="quote-section" id="about">
+      <span class="quote-mark">“</span>
+      <p>There is beauty in paying<br>attention to <i>small things.</i></p>
+      <span class="quote-credit">A NOTE FROM MORI &nbsp;·&nbsp; TAKE WHAT INSPIRES YOU</span>
+      <div class="quote-orb"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand" href="#"><span class="brand-mark">✳</span> mori<span class="brand-dot">.</span></a>
+    <span>MADE FOR THE MOODBOARD IN YOUR MIND.</span>
+    <a href="#discover">BACK TO TOP ↑</a>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="modal" id="imageModal" aria-hidden="true">
+    <button class="modal-close" id="modalClose" aria-label="Close preview">×</button>
+    <div class="modal-content"><img id="modalImage" src="" alt=""><div><p class="eyebrow">A LITTLE INSPIRATION</p><h2 id="modalTitle"></h2><p id="modalDescription"></p></div></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
